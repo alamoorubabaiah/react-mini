@@ -16,7 +16,6 @@ const Products = () => {
         setProducts(data.products);
     };
 
-
     return (
         <div className='container'>
             <h2>Products</h2>
@@ -29,7 +28,7 @@ const Products = () => {
                             <div className="card p-3">
                                <img src={prod.images[0]} alt={prod.title}style={{ width: "100%",height: "200px",objectFit: "contain"}}/>
                                 <h6>{prod.title}</h6>
-                                <mark style={{width:"100px",backgroundColor:"yellow", textAlign:"center",marginBottom:"10px"}}>{prod.price}</mark>
+                                <mark style={{width:"100px",backgroundColor:"yellow", textAlign:"center",marginBottom:"10px"}}> ${prod.price}</mark>
 
                                 <button className='btn btn-primary'>Details </button>
                                     </div>

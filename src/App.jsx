@@ -2,7 +2,6 @@
 import './App.css'
 import Navbar from './Components/Navbar'
 import Products from './Components/Products'
-import Searchbar from './Components/Searchbar'
 
 function App() {
 
@@ -10,7 +9,6 @@ function App() {
     <>
     <Navbar />
     <Products />
-    <Searchbar />
 
     </>
   )

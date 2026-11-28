@@ -1,35 +1,20 @@
+import React from 'react'
+import { Route, Routes } from 'react-router-dom'
 
-import React, { useState } from "react";
-import { Route, Routes } from "react-router-dom";
-
-import Navbar from "../Components/Navbar";
-import Products from "../Components/Products";
+import Navbar from '../Components/Navbar'
+import Products from '../Components/Products'
 
 const Routings = () => {
+  return (
+    <div>
+        <Routes>
 
-    const [search, setSearch] = useState("");
-    const [category, setCategory] = useState("");
+        <Route path='/' element={<Navbar />} /> 
+        <Route path='/' element={<Products />} />
 
-    return (
-        <div>
+        </Routes>
+    </div>
+  )
+}
 
-            <Navbar setSearch={setSearch} />
-
-            <Routes>
-                <Route
-                    path="/"
-                    element={
-                        <Products
-                            search={search}
-                            category={category}
-                            setCategory={setCategory}
-                        />
-                    }
-                />
-            </Routes>
-
-        </div>
-    );
-};
-
-export default Routings;
+export default Routings
